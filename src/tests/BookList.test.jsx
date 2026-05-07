@@ -18,7 +18,7 @@ describe("Checks card's border changes color on click", () => {
     expect(
       singleBooks.every((card) => {
         fireEvent.click(card);
-        return (card.style.borderColor = "red");
+        return card.style.borderColor === "red";
       }),
     ).toBeTruthy();
   });
